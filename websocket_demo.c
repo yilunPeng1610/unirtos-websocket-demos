@@ -24,6 +24,7 @@
 #if (defined(CONFIG_QOSA_BK7238_PLATFORM_FUNC) ||defined(CONFIG_QOSA_BK7258_PLATFORM_FUNC) || defined(CONFIG_QOSA_ECR6600_PLATFORM_FUNC)) 
 #include "qosa_wlan.h"
 #endif
+#include "unirtos_app_init_registry.h"
 #define QOS_LOG_TAG                   LOG_TAG
 
 #define WEBSOCKET_DEMO_TASK_STACK_SIZE 4096 /*!< Web demo task stack size in bytes */
